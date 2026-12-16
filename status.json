@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w13",
- "updated": "2026-12-16 12:36 UTC",
+ "updated": "2026-12-16 12:43 UTC",
  "tasks": [
   {
    "court": "adms_burgas",
@@ -8,9 +8,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2019 вид 07 № 1",
-   "decisions": 1276,
-   "other": 624
+   "at": "2019 вид 07 № 70",
+   "decisions": 1295,
+   "other": 640
   },
   {
    "court": "os_targovishte",
