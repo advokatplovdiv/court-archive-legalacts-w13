@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w13",
- "updated": "2026-12-17 11:16 UTC",
+ "updated": "2026-12-17 11:46 UTC",
  "tasks": [
   {
    "court": "adms_burgas",
@@ -8,9 +8,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2017 вид 07 № 777",
-   "decisions": 5805,
-   "other": 2609
+   "at": "2017 вид 07 № 1016",
+   "decisions": 5884,
+   "other": 2651
   },
   {
    "court": "adms_montana",
