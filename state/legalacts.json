@@ -2,17 +2,17 @@
  "task": 1,
  "year_i": 2,
  "kind_i": 1,
- "n": 1,
- "misses": 0,
+ "n": 699,
+ "misses": 46,
  "done_tasks": [
   "adms_burgas"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 536,
+ "cycle_reqs": 1400,
  "blocked_runs": 0,
- "disc": 0,
- "pause_until": 0,
+ "disc": 1,
+ "pause_until": 1797643204.9803782,
  "gapstats": {
   "adms_burgas": {
    "2020": {
