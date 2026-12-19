@@ -2,14 +2,14 @@
  "task": 1,
  "year_i": 5,
  "kind_i": 0,
- "n": 222,
- "misses": 0,
+ "n": 396,
+ "misses": 2,
  "done_tasks": [
   "adms_burgas"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 441,
+ "cycle_reqs": 1027,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0,
