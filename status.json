@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w13",
- "updated": "2026-12-19 05:08 UTC",
+ "updated": "2026-12-19 05:38 UTC",
  "tasks": [
   {
    "court": "adms_burgas",
@@ -18,9 +18,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2016 вид 07 № 329",
-   "decisions": 1676,
-   "other": 663
+   "at": "2016 вид 07 № 495",
+   "decisions": 1727,
+   "other": 688
   },
   {
    "court": "adms_yambol",
