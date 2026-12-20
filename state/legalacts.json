@@ -1,22 +1,23 @@
 {
- "task": 5,
- "year_i": 6,
- "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "task": 6,
+ "year_i": 0,
+ "kind_i": 1,
+ "n": 247,
+ "misses": 145,
  "done_tasks": [
   "adms_burgas",
   "adms_montana",
   "adms_yambol",
   "adms_silistra",
-  "rs_dryanovo"
+  "rs_dryanovo",
+  "rs_tervel"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 544,
+ "cycle_reqs": 1400,
  "blocked_runs": 0,
- "disc": 0,
- "pause_until": 0,
+ "disc": 1,
+ "pause_until": 1797801189.3126392,
  "gapstats": {
   "adms_burgas": {
    "2020": {

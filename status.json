@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w13",
- "updated": "2026-12-20 20:35 UTC",
+ "updated": "2026-12-20 21:06 UTC",
  "tasks": [
   {
    "court": "adms_burgas",
@@ -57,7 +57,7 @@
    "label": "РС Тервел",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 801,
    "other": 0
@@ -67,9 +67,9 @@
    "label": "РС Брезник",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 02 № 247",
+   "decisions": 119,
    "other": 0
   },
   {
