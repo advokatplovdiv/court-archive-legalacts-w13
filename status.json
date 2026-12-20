@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w13",
- "updated": "2026-12-20 00:33 UTC",
+ "updated": "2026-12-20 00:51 UTC",
  "tasks": [
   {
    "court": "adms_burgas",
@@ -37,7 +37,7 @@
    "label": "АдмС Силистра",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 773,
    "other": 513
@@ -47,9 +47,9 @@
    "label": "РС Дряново",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 307",
+   "decisions": 48,
    "other": 0
   },
   {
