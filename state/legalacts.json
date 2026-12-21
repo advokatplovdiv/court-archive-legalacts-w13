@@ -1,9 +1,9 @@
 {
- "task": 7,
- "year_i": 6,
- "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "task": 8,
+ "year_i": 0,
+ "kind_i": 1,
+ "n": 17,
+ "misses": 14,
  "done_tasks": [
   "adms_burgas",
   "adms_montana",
@@ -11,14 +11,15 @@
   "adms_silistra",
   "rs_dryanovo",
   "rs_tervel",
-  "rs_breznik"
+  "rs_breznik",
+  "rs_krumovgrad"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 1103,
+ "cycle_reqs": 1400,
  "blocked_runs": 0,
- "disc": 0,
- "pause_until": 0,
+ "disc": 1,
+ "pause_until": 1797851091.5711815,
  "gapstats": {
   "adms_burgas": {
    "2020": {
