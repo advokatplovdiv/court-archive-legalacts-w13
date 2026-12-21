@@ -1,6 +1,6 @@
 {
- "task": 8,
- "year_i": 6,
+ "task": 9,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -12,11 +12,17 @@
   "rs_dryanovo",
   "rs_tervel",
   "rs_breznik",
-  "rs_krumovgrad"
+  "rs_krumovgrad",
+  "rs_tran"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   9,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 729,
+ "cycle_reqs": 1224,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
