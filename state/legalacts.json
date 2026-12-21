@@ -2,8 +2,8 @@
  "task": 6,
  "year_i": 5,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 321,
+ "misses": 16,
  "done_tasks": [
   "adms_burgas",
   "adms_montana",
@@ -14,9 +14,9 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 629,
+ "cycle_reqs": 1347,
  "blocked_runs": 0,
- "disc": 0,
+ "disc": 1,
  "pause_until": 0,
  "gapstats": {
   "adms_burgas": {
