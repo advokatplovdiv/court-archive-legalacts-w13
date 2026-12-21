@@ -15,12 +15,7 @@
   "rs_krumovgrad",
   "rs_tran"
  ],
- "gapq": [
-  [
-   9,
-   2017
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 28,
  "blocked_runs": 1,
@@ -327,6 +322,11 @@
     "acts": 0
    },
    "2018": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2017": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
