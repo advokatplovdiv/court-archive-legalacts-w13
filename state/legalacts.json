@@ -1,8 +1,8 @@
 {
  "task": 9,
- "year_i": 5,
- "kind_i": 1,
- "n": 73,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_burgas",
@@ -15,11 +15,16 @@
   "rs_krumovgrad",
   "rs_tran"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   9,
+   2015
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 400,
+ "cycle_reqs": 753,
  "blocked_runs": 0,
- "disc": 1,
+ "disc": 0,
  "pause_until": 0,
  "gapstats": {
   "adms_burgas": {
