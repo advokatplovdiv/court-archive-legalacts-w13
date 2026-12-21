@@ -15,12 +15,7 @@
   "rs_krumovgrad",
   "rs_tran"
  ],
- "gapq": [
-  [
-   9,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1224,
  "blocked_runs": 0,
@@ -310,6 +305,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "rs_ivaylovgrad": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
