@@ -1,6 +1,6 @@
 {
- "task": 9,
- "year_i": 6,
+ "task": 10,
+ "year_i": 0,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -13,7 +13,8 @@
   "rs_tervel",
   "rs_breznik",
   "rs_krumovgrad",
-  "rs_tran"
+  "rs_tran",
+  "rs_ivaylovgrad"
  ],
  "gapq": [],
  "gapv": 1,
