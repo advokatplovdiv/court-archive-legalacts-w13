@@ -16,12 +16,7 @@
   "rs_tran",
   "rs_ivaylovgrad"
  ],
- "gapq": [
-  [
-   10,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1150,
  "blocked_runs": 0,
@@ -343,6 +338,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "adms_dobrich": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
