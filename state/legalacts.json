@@ -16,12 +16,7 @@
   "rs_tran",
   "rs_ivaylovgrad"
  ],
- "gapq": [
-  [
-   10,
-   2018
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 944,
  "blocked_runs": 0,
@@ -355,6 +350,11 @@
     "acts": 0
    },
    "2019": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2018": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
