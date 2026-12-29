@@ -2,8 +2,8 @@
  "task": 12,
  "year_i": 2,
  "kind_i": 1,
- "n": 931,
- "misses": 1,
+ "n": 982,
+ "misses": 0,
  "done_tasks": [
   "adms_burgas",
   "adms_montana",
