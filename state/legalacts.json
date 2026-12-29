@@ -2,7 +2,7 @@
  "task": 12,
  "year_i": 3,
  "kind_i": 0,
- "n": 708,
+ "n": 927,
  "misses": 4,
  "done_tasks": [
   "adms_burgas",
@@ -20,7 +20,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 399,
+ "cycle_reqs": 886,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0,
