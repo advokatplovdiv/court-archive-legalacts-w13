@@ -1,9 +1,9 @@
 {
- "task": 12,
- "year_i": 6,
+ "task": 13,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 229,
+ "misses": 6,
  "done_tasks": [
   "adms_burgas",
   "adms_montana",
@@ -16,14 +16,15 @@
   "rs_tran",
   "rs_ivaylovgrad",
   "adms_dobrich",
-  "rs_pazardzhik"
+  "rs_pazardzhik",
+  "rs_dobrich"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 1106,
+ "cycle_reqs": 1400,
  "blocked_runs": 0,
- "disc": 0,
- "pause_until": 0,
+ "disc": 1,
+ "pause_until": 1798711679.747443,
  "gapstats": {
   "adms_burgas": {
    "2020": {
